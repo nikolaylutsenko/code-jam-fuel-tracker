@@ -1,0 +1,35 @@
+<div class="weather-container">
+  <h2>Weather Forecast</h2>
+
+  <div *ngIf="!isLoggedIn" class="auth-message">
+    <p>{{ error || 'Please login to view the weather forecast.' }}</p>
+    <button (click)="goToLogin()">Go to Login</button>
+  </div>
+
+  <div *ngIf="isLoggedIn && error" class="error-message">
+    <p>{{ error }}</p>
+  </div>
+
+  <div *ngIf="isLoggedIn && !error && !forecasts" class="loading">
+    <p>Loading weather forecast...</p>
+  </div>
+
+  <table *ngIf="isLoggedIn && forecasts && !error" class="weather-table">
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>Temperature (°C)</th>
+        <th>Temperature (°F)</th>
+        <th>Summary</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let f of forecasts">
+        <td>{{ f.date }}</td>
+        <td>{{ f.temperatureC }}</td>
+        <td>{{ f.temperatureF }}</td>
+        <td>{{ f.summary }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

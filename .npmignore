@@ -1,0 +1,6 @@
+# .npmignore for publishing (if needed)
+node_modules/
+dist/
+build/
+coverage/
+.env*

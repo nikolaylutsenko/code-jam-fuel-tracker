@@ -1,0 +1,12 @@
+<h2>My Vehicles</h2>
+<button mat-raised-button color="primary" routerLink="/add-vehicle">Add Vehicle</button>
+<mat-list>
+  <mat-list-item *ngFor="let vehicle of vehicles">
+    <div matListItemTitle>{{ vehicle.name }}</div>
+    <div matListItemLine>{{ vehicle.make }} {{ vehicle.model }} ({{ vehicle.year }}) - {{ vehicle.fuelType }}</div>
+    <button mat-icon-button (click)="deleteVehicle(vehicle.id)" matListItemMeta>
+      <mat-icon>delete</mat-icon>
+    </button>
+  </mat-list-item>
+</mat-list>
+<p *ngIf="vehicles.length === 0">No vehicles found. <a routerLink="/add-vehicle">Add one</a></p>
