@@ -1,0 +1,33 @@
+# .gitignore for .NET/Angular monorepo
+# Universal
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# Node.js/Angular
+node_modules/
+dist/
+build/
+*.log
+.env*
+.angular/cache
+coverage/
+
+# .NET/C#
+bin/
+obj/
+*.user
+*.suo
+packages/
+
+# Docker
+Dockerfile*
+.dockerignore
+*.log*
+.env*
+
+# Misc
+.history/

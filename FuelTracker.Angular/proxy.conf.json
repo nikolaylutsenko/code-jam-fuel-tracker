@@ -1,0 +1,8 @@
+{
+  "/": {
+    "target": "http://localhost:5531",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  }
+}

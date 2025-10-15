@@ -1,0 +1,79 @@
+.weather-container {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.auth-message,
+.error-message,
+.loading {
+  padding: 20px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+.auth-message {
+  background-color: #fff3cd;
+  border: 1px solid #ffc107;
+  color: #856404;
+}
+
+.error-message {
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  color: #721c24;
+}
+
+.loading {
+  background-color: #d1ecf1;
+  border: 1px solid #bee5eb;
+  color: #0c5460;
+}
+
+.auth-message button,
+.error-message button {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.auth-message button:hover {
+  background-color: #0056b3;
+}
+
+.weather-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.weather-table thead {
+  background-color: #007bff;
+  color: white;
+}
+
+.weather-table th,
+.weather-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.weather-table tbody tr:hover {
+  background-color: #f5f5f5;
+}
+
+.weather-table tbody tr:last-child td {
+  border-bottom: none;
+}

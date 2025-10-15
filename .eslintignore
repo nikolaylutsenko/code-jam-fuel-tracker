@@ -1,0 +1,6 @@
+# .eslintignore for Angular/Node
+node_modules/
+dist/
+build/
+coverage/
+*.min.js
